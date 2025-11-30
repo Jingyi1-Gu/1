@@ -1,0 +1,17 @@
+"CoordinateSystem","SafeName","Y_Axis","X_Axis","AvgNonOverlapRate","NumClassPairs"
+"H_C_adjusted_vs_O_C","H_C_adjusted_vs_O_C","H_C_adjusted","O_C",0.983046098046098,15
+"H_C_adjusted_vs_O_minus_5_C","H_C_adjusted_vs_O_minus_5_C","H_C_adjusted","O_minus_5_C",0.983046098046098,15
+"H_C_adjusted_vs_O_C_minus_3","H_C_adjusted_vs_O_C_minus_3","H_C_adjusted","O_C_minus_3",0.983046098046098,15
+"H_C_adjusted_vs_O_minus_5_C_minus_3","H_C_adjusted_vs_O_minus_5_C_minus_3","H_C_adjusted","O_minus_5_C_minus_3",0.983046098046098,15
+"H_minus_4_C_adjusted_vs_O_C","H_minus_4_C_adjusted_vs_O_C","H_minus_4_C_adjusted","O_C",0.983046098046098,15
+"H_minus_4_C_adjusted_vs_O_minus_5_C","H_minus_4_C_adjusted_vs_O_minus_5_C","H_minus_4_C_adjusted","O_minus_5_C",0.983046098046098,15
+"H_minus_4_C_adjusted_vs_O_C_minus_3","H_minus_4_C_adjusted_vs_O_C_minus_3","H_minus_4_C_adjusted","O_C_minus_3",0.983046098046098,15
+"H_minus_4_C_adjusted_vs_O_minus_5_C_minus_3","H_minus_4_C_adjusted_vs_O_minus_5_C_minus_3","H_minus_4_C_adjusted","O_minus_5_C_minus_3",0.983046098046098,15
+"H_C_minus_3_adjusted_vs_O_C","H_C_minus_3_adjusted_vs_O_C","H_C_minus_3_adjusted","O_C",0.983046098046098,15
+"H_C_minus_3_adjusted_vs_O_minus_5_C","H_C_minus_3_adjusted_vs_O_minus_5_C","H_C_minus_3_adjusted","O_minus_5_C",0.983046098046098,15
+"H_C_minus_3_adjusted_vs_O_C_minus_3","H_C_minus_3_adjusted_vs_O_C_minus_3","H_C_minus_3_adjusted","O_C_minus_3",0.983046098046098,15
+"H_C_minus_3_adjusted_vs_O_minus_5_C_minus_3","H_C_minus_3_adjusted_vs_O_minus_5_C_minus_3","H_C_minus_3_adjusted","O_minus_5_C_minus_3",0.983046098046098,15
+"H_minus_4_C_minus_3_adjusted_vs_O_C","H_minus_4_C_minus_3_adjusted_vs_O_C","H_minus_4_C_minus_3_adjusted","O_C",0.983046098046098,15
+"H_minus_4_C_minus_3_adjusted_vs_O_minus_5_C","H_minus_4_C_minus_3_adjusted_vs_O_minus_5_C","H_minus_4_C_minus_3_adjusted","O_minus_5_C",0.983046098046098,15
+"H_minus_4_C_minus_3_adjusted_vs_O_C_minus_3","H_minus_4_C_minus_3_adjusted_vs_O_C_minus_3","H_minus_4_C_minus_3_adjusted","O_C_minus_3",0.983046098046098,15
+"H_minus_4_C_minus_3_adjusted_vs_O_minus_5_C_minus_3","H_minus_4_C_minus_3_adjusted_vs_O_minus_5_C_minus_3","H_minus_4_C_minus_3_adjusted","O_minus_5_C_minus_3",0.983046098046098,15

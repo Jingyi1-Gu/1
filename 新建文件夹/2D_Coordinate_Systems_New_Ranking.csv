@@ -1,0 +1,17 @@
+"CoordinateSystem","SafeName","Y_Axis","X_Axis","Avg_Inter_Distance","OxPL_Avg_Distance","Normalized_Inter_Distance","Normalized_OxPL_Distance","Composite_Score"
+"H_minus_4_C_adjusted_vs_O_C_minus_3","H_minus_4_C_adjusted_vs_O_C_minus_3","H_minus_4_C_adjusted","O_C_minus_3",0.176997170179129,0.246053153847359,0.293515128226416,1.66080705707093,1.95432218529735
+"H_C_adjusted_vs_O_C_minus_3","H_C_adjusted_vs_O_C_minus_3","H_C_adjusted","O_C_minus_3",0.165892538274364,0.222044574747804,0.293515128226416,1.21766979712029,1.5111849253467
+"H_minus_4_C_adjusted_vs_O_C","H_minus_4_C_adjusted_vs_O_C","H_minus_4_C_adjusted","O_C",0.150932294219299,0.211738885608162,0.293515128226416,1.02745300718421,1.32096813541063
+"H_minus_4_C_minus_3_adjusted_vs_O_C_minus_3","H_minus_4_C_minus_3_adjusted_vs_O_C_minus_3","H_minus_4_C_minus_3_adjusted","O_C_minus_3",0.161117451221689,0.206557291063367,0.293515128226416,0.93181396085688,1.2253290890833
+"H_C_minus_3_adjusted_vs_O_C_minus_3","H_C_minus_3_adjusted_vs_O_C_minus_3","H_C_minus_3_adjusted","O_C_minus_3",0.157252988414954,0.196247182923598,0.293515128226416,0.741515607426358,1.03503073565277
+"H_C_adjusted_vs_O_C","H_C_adjusted_vs_O_C","H_C_adjusted","O_C",0.137506830806214,0.183495621806327,0.293515128226416,0.506154246382502,0.799669374608918
+"H_minus_4_C_adjusted_vs_O_minus_5_C_minus_3","H_minus_4_C_adjusted_vs_O_minus_5_C_minus_3","H_minus_4_C_adjusted","O_minus_5_C_minus_3",0.130745080937585,0.166512293471469,0.293515128226416,0.192685233828964,0.48620036205538
+"H_minus_4_C_minus_3_adjusted_vs_O_C","H_minus_4_C_minus_3_adjusted_vs_O_C","H_minus_4_C_minus_3_adjusted","O_C",0.131110832623196,0.164316824436664,0.293515128226416,0.152162463682681,0.445677591909096
+"H_minus_4_C_adjusted_vs_O_minus_5_C","H_minus_4_C_adjusted_vs_O_minus_5_C","H_minus_4_C_adjusted","O_minus_5_C",0.125909072586246,0.161868674367954,0.293515128226416,0.106975844812091,0.400490973038507
+"H_C_minus_3_adjusted_vs_O_C","H_C_minus_3_adjusted_vs_O_C","H_C_minus_3_adjusted","O_C",0.12681670542053,0.151802812609493,0.293515128226416,-0.0788143421119162,0.2147007861145
+"H_C_adjusted_vs_O_minus_5_C_minus_3","H_C_adjusted_vs_O_minus_5_C_minus_3","H_C_adjusted","O_minus_5_C_minus_3",0.113198891709206,0.128902711954579,0.293515128226416,-0.501491911439654,-0.207976783213238
+"H_C_adjusted_vs_O_minus_5_C","H_C_adjusted_vs_O_minus_5_C","H_C_adjusted","O_minus_5_C",0.108209583774837,0.123057086069925,0.293515128226416,-0.609387286108864,-0.315872157882448
+"H_minus_4_C_minus_3_adjusted_vs_O_minus_5_C_minus_3","H_minus_4_C_minus_3_adjusted_vs_O_minus_5_C_minus_3","H_minus_4_C_minus_3_adjusted","O_minus_5_C_minus_3",0.102657399175916,0.0978163791825465,0.293515128226416,-1.07526648882675,-0.781751360600334
+"H_minus_4_C_minus_3_adjusted_vs_O_minus_5_C","H_minus_4_C_minus_3_adjusted_vs_O_minus_5_C","H_minus_4_C_minus_3_adjusted","O_minus_5_C",0.0976108284347693,0.0909346723303293,0.293515128226416,-1.20228528096891,-0.908770152742497
+"H_C_minus_3_adjusted_vs_O_minus_5_C_minus_3","H_C_minus_3_adjusted_vs_O_minus_5_C_minus_3","H_C_minus_3_adjusted","O_minus_5_C_minus_3",0.096772677320183,0.07746261994835,0.293515128226416,-1.45094507685714,-1.15742994863072
+"H_C_minus_3_adjusted_vs_O_minus_5_C","H_C_minus_3_adjusted_vs_O_minus_5_C","H_C_minus_3_adjusted","O_minus_5_C",0.0905260089478452,0.0683550935651894,0.293515128226416,-1.61904683205167,-1.32553170382525
